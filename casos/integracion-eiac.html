@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integración de datos EIAC en seguros · Santiago Vites</title>
+<meta name="description" content="Coordinación de datos entre ramos, integración y automatización de controles de coherencia para el intercambio EIAC en FIATC Seguros.">
+<link rel="canonical" href="https://vites.dev/casos/integracion-eiac.html">
+<link rel="stylesheet" href="../estilos.css">
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><a class="marca" href="../">vites.dev</a><nav aria-label="Principal"><a href="../#caso-eiac">Experiencia</a><a href="../#contacto">Contacto</a></nav></header>
+<main class="lectura" id="contenido"><article>
+<p class="acento">Experiencia · FIATC Seguros</p>
+<h1>Integración de datos para agentes con EIAC</h1>
+<p>En FIATC participé en la adaptación del intercambio de información con agentes al estándar EIAC. Mi trabajo combinó la extracción de datos, la coordinación con los equipos de cada ramo y el control de coherencia de la información publicada.</p>
+<h2>Coordinar la entrega de datos</h2>
+<p>Los requisitos generales se compartían por correo. Hablaba con programadores y perfiles funcionales de cada ramo para aclarar qué campos se necesitaban en cada fase y cómo debían entregarlos. Cubríamos primero los datos obligatorios y después incorporábamos los opcionales disponibles.</p>
+<h2>Integrar las aportaciones</h2>
+<p>Extraía los datos que correspondían al equipo transversal y los reunía con las entregas de los ramos. El resultado alimentaba el conversor a XML desarrollado por otro equipo.</p>
+<ol class="flujo-eiac" aria-label="Flujo de información">
+<li>Datos de cada ramo y del equipo transversal</li>
+<li>Recogida e integración de las aportaciones</li>
+<li>Conversión a XML y publicación para los agentes</li>
+<li>Revisión de la coherencia de los datos publicados</li>
+</ol>
+<h2>Automatizar una revisión diaria</h2>
+<p>Revisaba a diario la coherencia de los datos publicados para los agentes. Para automatizar esa tarea utilicé R y una base de datos local. El conversor ya comprobaba el formato y los campos obligatorios.</p>
+<p>Esta experiencia me permitió trabajar entre los equipos que conocían cada ramo y los sistemas que preparaban la información para los agentes.</p>
+</article></main>
+<footer>Santiago Vites</footer>
+</body>
+</html>
