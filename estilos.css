@@ -41,3 +41,6 @@ footer { color: var(--muted); border-top: 1px solid var(--border); }
 .lectura h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); line-height: 1; letter-spacing: -.055em; }
 .lectura h2 { margin-top: 2rem; }
 @media (max-width: 42rem) { .perfil, .notas { grid-template-columns: 1fr; gap: 1rem; } }
+
+.flujo-eiac { padding-left: 1.5rem; color: var(--muted); line-height: 1.65; }
+.flujo-eiac li { padding: .3rem 0 .3rem .4rem; }
